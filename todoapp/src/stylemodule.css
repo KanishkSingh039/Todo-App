@@ -1,0 +1,14 @@
+.header {
+    font-size: 25px;
+}
+
+.namewrapper {
+    padding: 50px;
+    color: #242424;
+}
+
+.todowrapper {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(4, 1fr);
+}
